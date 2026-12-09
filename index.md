@@ -5,7 +5,7 @@ nav_order: 1
 layout: home
 ---
 
-# Startpunkt Kaffee
+# Startpunkt Kaffee (wip)
 
 **Eine Wissensbasis für Menschen, die Kaffee nicht erst seit gestern trinken.** Hier sammeln wir belastbare Grundlagen, praktische Experimente und Meinungen mit Ansage. Der Ton darf locker sein; bei Mühlen bleiben wir sachlich. Espresso bekommt einen Klappstuhl am Rand, Pour-over und Mühlen den guten Platz am Tisch.
 
@@ -13,7 +13,7 @@ layout: home
 
 ## Mühlen
 
-Die Mühle ist kein glamouröser Teil der Ausrüstung. Sie steht herum, macht Geräusche und entscheidet trotzdem mit, ob dein Kaffee klar, ausgewogen oder bloß interessant auf eine anstrengende Art schmeckt. Hier geht es um Mahlwerke, Partikelverteilung, Einstellbarkeit und die Frage, was für deinen Brühstil tatsächlich einen Unterschied macht.
+Die Mühle ist kein glamouröser Teil der Ausrüstung. Sie steht herum, macht Geräusche und entscheidet mit, ob dein Kaffee klar, ausgewogen oder bloß interessant auf eine anstrengende Art schmeckt. Hier geht es um Mahlwerke, Partikelverteilung, Einstellbarkeit und die Frage, was für deinen Brühstil tatsächlich einen Unterschied macht.
 
 - [Handmühlen](/handmuehlen.html)
 - [Elektrische Mühlen](/elektrische-muehlen.html)

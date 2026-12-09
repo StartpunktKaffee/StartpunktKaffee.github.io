@@ -1,9 +1,9 @@
 ---
-title: Brühgeräte & Filter
+title: Dripper & Filter
 nav_order: 5
 ---
 
-# Brühgeräte & Filter
+# Dripper & Filter
 
 Kegelförmige und flache Brühbetten unterscheiden sich in Geometrie und Strömung. Auch Papier, Rillen, Öffnungen und Bettiefe beeinflussen den Ablauf. Das macht einen Dripper nicht per se überlegen; es macht ihn zu einem anderen Versuchsaufbau.
 
