@@ -15,9 +15,9 @@ layout: home
 
 Die Mühle ist kein glamouröser Teil der Ausrüstung. Sie steht herum, macht Geräusche und entscheidet trotzdem mit, ob dein Kaffee klar, ausgewogen oder bloß interessant auf eine anstrengende Art schmeckt. Hier geht es um Mahlwerke, Partikelverteilung, Einstellbarkeit und die Frage, was für deinen Brühstil tatsächlich einen Unterschied macht.
 
-- [Handmühlen](handmuehlen)
-- [Elektrische Mühlen](elektrische-muehlen)
+- [Handmühlen](/handmuehlen.html)
+- [Elektrische Mühlen](/elektrische-muehlen.html)
 
 ## Weitere Themen
 
-Im Menü findest du außerdem [Pour-over](pour-over), [Bohnen & Aufbereitung](bohnen), [Wasser](wasser), [Brühgeräte & Filter](bruehgeraete), [Espresso](espresso), das [Glossar](glossar) und [Wie wir hier arbeiten](arbeitsweise).
+Im Menü findest du außerdem [Pour-over](/pour-over.html), [Bohnen & Aufbereitung](/bohnen.html), [Wasser](/wasser.html), [Brühgeräte & Filter](/bruehgeraete.html), [Espresso](/espresso.html), das [Glossar](/glossar.html) und [Wie wir hier arbeiten](/arbeitsweise.html).
